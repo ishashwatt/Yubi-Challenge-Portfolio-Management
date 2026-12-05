@@ -1,0 +1,33 @@
+[project]
+name = "yubi-challenge-portfolio"
+version = "1.0.0"
+description = "Autonomous Multi-Agent Portfolio Management System with Deterministic Compliance Invariants"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "numpy==2.1.3",
+    "pydantic==2.10.3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==8.3.4",
+    "pytest-xdist==3.8.0",
+    "hypothesis==6.122.1",
+]
+
+[project.scripts]
+yubi-pms = "src.main:main"
+
+[build-system]
+requires = ["setuptools==75.6.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v --tb=short"
