@@ -4,7 +4,7 @@
 > **Candidate Name:** Shashwat Pratap Singh  
 > **Institution & Roll Identifier:** Vellore Institute of Technology, Bhopal | 23BAI11174  
 > **GitHub Repository Link:** https://github.com/ishashwatt/Yubi-Challenge-Portfolio-Management  
-> **Target Commit Hash:** [Exact 7-to-40 character SHA at cutoff]
+> **Target Commit Hash:** 9eb49a7d04b8fd704a531c2088467eff08d3082c
 
 ---
 
